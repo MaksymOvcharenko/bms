@@ -100,7 +100,7 @@ const ServiceSection = () => {
               height={500}
             />
             <p>{t("engine.desc1")}</p>
-          <p>{t("engine.desc2")}</p>
+          {t("engine.desc2") && <p>{t("engine.desc2")}</p>}
            <GradientBar />
           </div>
     
@@ -139,7 +139,7 @@ const ServiceSection = () => {
           </div>
     
           {/* 4 */}
-          <div className={styles.block4}>
+          <div className={styles.block4} hidden={!t("oil.text")}>
             <div className={styles.imageWrapper}>
               <Image
                 src="/images/uslugi/serwismechaniczny/sq/4.jpg"
@@ -156,7 +156,7 @@ const ServiceSection = () => {
           </div>
     
           {/* 5 */}
-          <div className={styles.block5}>
+          <div className={styles.block5} hidden={!t("exhaust.text")}>
             <div className={styles.imageWrapper}>
               <Image
                 src="/images/uslugi/serwismechaniczny/sq/5.jpg"

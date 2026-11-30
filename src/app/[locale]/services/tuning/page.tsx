@@ -100,8 +100,7 @@ const ServiceSection = () => {
               height={500}
           />
            <GradientBar />
-            {/* <p>{t("block1.title")}</p>
-            <p>{t("block1.desc")}</p> */}
+            <p>{t("intro")}</p>
           </div>
     
           {/* 2 */}
@@ -133,13 +132,13 @@ const ServiceSection = () => {
               />
             </div>
             <div className={styles.text}>
-              <h3>{t("block2.title")}</h3>
+              {t("block2.title") && <h3>{t("block2.title")}</h3>}
               <p>{t("block2.desc")}</p>
             </div>
           </div>
     
           {/* 4 */}
-          <div className={styles.block4}>
+          <div className={styles.block4} hidden={!t("block3.desc")}>
             <div className={styles.imageWrapper}>
               <Image
                 src="/images/uslugi/tuning/sq/4.jpg"
@@ -156,7 +155,7 @@ const ServiceSection = () => {
           </div>
     
           {/* 5 */}
-          <div className={styles.block5}>
+          <div className={styles.block5} hidden={!t("block4.desc")}>
             <div className={styles.imageWrapper}>
               <Image
                 src="/images/uslugi/tuning/sq/5.jpg"

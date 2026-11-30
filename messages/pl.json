@@ -106,288 +106,305 @@
   "Services": {
     "Mechanical": {
       "engine": {
-        "title": "Serwis Mechaniczny – POSTAW NA DOŚWIADCZENIE I PROFESJONALIZM BLS Serwisu",
-        "desc1": "Świadczymy kompleksowe usługi z zakresu mechaniki samochodowej.",
-        "desc2": "W BLS serwis łączymy wieloletnie doświadczenie z nowoczesną technologią, aby zapewnić Twojemu samochodowi (jak i BMW MOTORRAD) najwyższą jakość opieki. Nasz serwis jest wyposażony w nowoczesny sprzęt, taki jak w ASO BMW/MINI/Rolls-Royce. Oferujemy m.in. regenerację turbin oraz mycie DPF, aby poprawić sprawność i wydajność Twojego auta."
+        "title": "Serwis mechaniczny BMW, MINI i Rolls-Royce",
+        "desc1": "Jeśli zbliża się wymiana oleju, przy zapisie podaj końcówkę VIN i dobierzemy olej i filtry do Twojego auta oraz ustalimy, które płyny eksploatacyjne wymagają wymiany. Na przegląd możesz przyjechać do BLS Service w Krakowie lub BLS Select w Wolicy pod Warszawą.",
+        "desc2": ""
       },
       "engineDetail": {
-        "title": "Serwis silnika – maksymalna moc i optymalna wydajność",
-        "text": "Świadczymy kompleksowe usługi – od rutynowych przeglądów po skomplikowane naprawy. Dzięki precyzyjnej diagnostyce komputerowej szybko wykrywamy nawet najmniejsze usterki, co pozwala zapobiec poważniejszym awariom w przyszłości. Serwis układu rozrządu wykonujemy z dużą dokładnością, mając świadomość, jak ważny jest to element dla trwałości i niezawodności silnika."
+        "title": "Silnik, turbosprężarka i wydech",
+        "text": "Przy spadku mocy zaczynamy od diagnostyki silnika. W zależności od przyczyny zajmujemy się naprawą jednostki, serwisem rozrządu lub regeneracją turbosprężarki. Czyścimy i wymieniamy filtry DPF. Naprawiamy też wydechy, w tym tłumiki środkowe i końcowe."
       },
       "suspension": {
-        "title": "Zawieszenie – komfort i stabilność na drodze",
-        "text": "Oferujemy kompleksową diagnostykę i serwis zawieszenia, wykorzystując najnowocześniejsze technologie pomiarowe. Nasi wykwalifikowani technicy specjalizują się w wymianie amortyzatorów, sprężyn oraz innych elementów układu jezdnego. Dbamy o to, aby każda część współgrała idealnie, zapewniając optymalną charakterystykę jazdy."
+        "title": "Zawieszenie i układ jezdny",
+        "text": "Gdy auto stuka na nierównościach albo gorzej trzyma się drogi, sprawdzamy stan zawieszenia. Wymieniamy zużyte amortyzatory, sprężyny i pozostałe elementy układu jezdnego. Obsługujemy również motocykle BMW Motorrad."
       },
       "oil": {
-        "title": "Wymiana oleju, filtrów i płynów – sekret długowieczności Twojego silnika",
-        "text": "Systematyczna wymiana oleju to podstawa trwałości i niezawodnej pracy silnika. W BLS Serwic wykonujemy tę usługę z pełnym zaangażowaniem, zdając sobie sprawę, jak istotny wpływ ma ona na stan całego samochodu."
+        "title": "",
+        "text": ""
       },
       "exhaust": {
-        "title": "Tłumiki i układ wydechowy",
-        "text": "Przeprowadzamy naprawę układu wydechowego od A do Z, wymiana DPF, czyszczenie DPF, wymiana tłumików końcowych, jak i środkowych."
+        "title": "",
+        "text": ""
       }
     },
     "Electrical": {
-      "title": "Usługi elektryczne",
-      "intro": "W naszym serwisie BMW w Krakowie oferujemy kompleksowe usługi elektryczne, obejmujące wszystkie systemy elektroniczne i okablowanie montowane w najnowszych i starszych modelach BMW. Dzięki zastosowaniu profesjonalnych narzędzi diagnostycznych, takich jak interfejsy ISTA/P, ISTA/D oraz multimetrami wysokiej klasy, jesteśmy w stanie szybko zlokalizować i usunąć wszelkie awarie.",
+      "title": "Elektryk samochodowy BMW w Krakowie i pod Warszawą",
+      "intro": "Centralny zamek przestaje reagować, reflektor gaśnie w czasie jazdy albo rozrusznik raz działa, raz milczy? Przy zgłoszeniu powiedz nam, kiedy pojawia się problem. Taka informacja pomaga odtworzyć usterkę, szczególnie gdy w warsztacie wszystko akurat działa.",
       "engine": {
-        "title": "Elektryk samochodowy BMW – fachowa diagnoza",
-        "desc": "Dzięki profesjonalnemu sprzętowi jesteśmy w stanie szybko zlokalizować przyczynę problemu i skutecznie ją usunąć. Naprawa elektryki w BMW obejmuje m.in. alternatory, rozruszniki, moduły komfortu, oświetlenie, centralne zamki, a także komputer sterujący silnika. Stosujemy wyłącznie sprawdzone części i procedury zgodne z zaleceniami producenta."
+        "title": "Diagnostyka i naprawa instalacji elektrycznej BMW",
+        "desc": "Sprawdzamy zasilanie, przewody i obwody miernikiem, a dane ze sterowników odczytujemy narzędziami BMW, w tym ISTA/D. Do programowania starszych modeli korzystamy również z ISTA/P. Obsługujemy generacje E, F, G i U. Naprawiamy układy rozruchu i ładowania, oświetlenie, centralne zamki, moduły komfortu i układy sterowania silnikiem."
       },
       "suspension": {
-        "title": "Naprawa instalacji elektrycznej BMW – doświadczenie i jakość",
-        "desc": "Nasz zespół to wykwalifikowani mechanicy i elektrycy, którzy od lat specjalizują się w marce BMW. Dzięki temu możemy zaoferować kompleksową obsługę zarówno dla starszych modeli E i F seria, jak i najnowszych G oraz U serii. Każda naprawa elektryki BMW wykonywana jest z najwyższą starannością, aby zapewnić niezawodność i bezpieczeństwo."
+        "title": "",
+        "desc": "Po naprawie sprawdzamy działanie obwodu, wykonujemy potrzebne kalibracje i, gdy usterka ujawnia się w ruchu, jazdę próbną. Przebieg prac dokumentujemy zdjęciami i raportem. Wizytę umówisz przy ul. Skręconej w Krakowie lub w Wolicy pod Warszawą."
       },
       "service": {
-        "title": "Serwis BMW – gwarancja sprawności i komfortu jazdy",
-        "desc": "Oddając samochód do BLS Servicu, zyskujesz pewność, że zostanie on naprawiony szybko i skutecznie. Każdy etap naprawy poprzedza szczegółowa, komputerowa diagnostyka oraz test manualny wszystkich obwodów. Po zakończeniu napraw wykonujemy kalibracje i test drogowy w celu potwierdzenia prawidłowego działania. Zawsze udokumentowujemy przebieg prac zdjęciami i raportem technicznym, dzięki czemu masz pełną kontrolę nad stanem elektrycznym swojego BMW."
+        "title": "",
+        "desc": ""
+      },
+      "exhaust": {
+        "title": "",
+        "text": ""
       }
     },
     "Tuning": {
-      "title": "Tuning",
+      "title": "Tuning BMW. Silnik, skrzynia biegów i osprzęt",
+      "intro": "Chcesz poprawić reakcję silnika na gaz czy zmienić moment, w którym automat redukuje bieg? To dwie różne modyfikacje. W BLS Service w Krakowie i BLS Select w Wolicy pod Warszawą dobieramy zakres tuningu do silnika, skrzyni i tego, jak używasz auta.",
       "block1": {
-        "title": "Tuning BMW – profesjonalny serwis i personalizacja",
-        "desc": "Specjalizujemy się w usługach takich jak chip tuning BMW, unlocking ECU, modernizacja układu wydechowego, zawieszenia, dopracowanie systemów dolotu (m.in. EVENTURY), downpipe, montaż akcesoriów sportowych oraz turbin hybrydowych."
+        "title": "Chip tuning BMW i modyfikacje mechaniczne",
+        "desc": "Przy strojeniu silnika pracujemy m.in. z bootmod3. Sprawdzamy wersję sterownika ECU i ustalamy, czy wymaga odblokowania. Zakres zmian w mocy i momencie obrotowym dobieramy do osprzętu. Montujemy też turbosprężarki hybrydowe, układy dolotowe Eventuri, elementy wydechu, w tym downpipe, oraz sportowe zawieszenie i akcesoria."
       },
       "block2": {
-        "title": "Chip tuning BMW – więcej mocy i lepsze osiągi",
-        "desc": "Dzięki nowoczesnemu sprzętu komputerowemu jesteśmy w stanie zoptymalizować pracę silnika, zwiększyć moc oraz moment obrotowy, przy jednoczesnym zachowaniu bezpieczeństwa i niezawodności. Każdy chip tuning BMW wykonujemy zgodnie z zaleceniami producenta i z wykorzystaniem sprawdzonych rozwiązań"
+        "title": "Strojenie skrzyni przez xHP",
+        "desc": "Dla obsługiwanych wersji ZF 6HP, ZF 8HP i siedmiobiegowej DCT oferujemy strojenie skrzyni za pomocą xHP Flashtool. W skrzyniach ZF dobieramy jeden z trzech poziomów do oczekiwanej charakterystyki zmiany biegów. Jeśli auto jest na gwarancji, przed modyfikacją sprawdź warunki ochrony dla swojego samochodu."
       },
       "block3": {
-        "title": "xHP Flashtool",
-        "desc": "xHP Flashtool to pierwsze i jedyne na świecie kompletne rozwiązanie do tuningu Twojego BMW z ZF6HP, ZF8HP lub 7-biegową automatyczną skrzynią biegów DCT.xHP koncentruje się całkowicie na maksymalnym wykorzystaniu możliwości automatycznej skrzyni biegów i jest wiodącym na świecie rozwiązaniem dla pojazdów BMW. Oferujemy trzy poziomy dostrajania skrzyń biegów ZF, które mają własną specjalizację w zależności od zastosowania i osobistych preferencji."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Tuning BMW – chip tuning z bootmod",
-        "desc": "Specjalizujemy się w chip tuningu BMW z wykorzystaniem m.in bootmod, który umożliwia odblokowanie ECU i precyzyjne dostosowanie ustawień silnika. Dzięki temu zwiększamy moc, moment obrotowy i poprawiamy reakcję na gaz, zapewniając lepsze osiągi i dynamikę jazdy. Nasz tuning BMW jest bezpieczny, wykonany zgodnie z wymaganiami producenta, bez utraty gwarancji. Skontaktuj się z nami, aby dostosować BMW do swojego stylu jazdy!"
+        "title": "",
+        "desc": ""
       }
     },
     "Kodowanie": {
-      "title": "Kodowanie i programowanie BMW – nowoczesny serwis",
+      "title": "Kodowanie i programowanie BMW",
+      "intro": "Po wymianie modułu BMW może wymagać wgrania oprogramowania i zakodowania sterownika pod wyposażenie konkretnego egzemplarza. Przy wymianie akumulatora wykonujemy rejestrację, a jeśli zmienił się jego typ lub pojemność, sprawdzamy również potrzebę kodowania.",
       "block1": {
-        "title": "Oferujemy profesjonalne kodowanie BMW oraz kompleksowe programowanie modułów i sterowników. ",
-        "desc": "Dzięki tej usłudze możliwe jest odblokowanie ukrytych funkcji (m.in MGU, CarPlay, odczytywanie znaków drogowych i wiele innych)."
+        "title": "Apple CarPlay, multimedia i funkcje komfortu",
+        "desc": "Jeśli zależy Ci na Apple CarPlay, rozpoznawaniu znaków drogowych albo zmianie ustawień komfortu, zacznij od podania modelu i rocznika. Sprawdzimy wyposażenie auta, w tym wersję jednostki multimedialnej, np. MGU. Od niej i od zamontowanego sprzętu zależy, które funkcje można uruchomić samym kodowaniem."
       },
       "block2": {
-        "title": "Programowanie BMW – pełna funkcjonalność i bezpieczeństwo",
-        "desc": "Specjalistyczny sprzęt diagnostyczny pozwala nam przeprowadzić programowanie sterowników BMW zgodnie z najnowszymi standardami producenta. Aktualizujemy oprogramowanie, przywracamy poprawne działanie modułów oraz wprowadzamy zmiany poprawiające komfort i bezpieczeństwo jazdy."
+        "title": "",
+        "desc": "Programujemy i aktualizujemy sterowniki zgodnie z procedurą dla danego BMW. Na kodowanie zapraszamy do Krakowa i do Wolicy pod Warszawą. Przy rezerwacji podaj funkcję, którą chcesz uruchomić, albo oznaczenie wymienionego modułu."
       },
       "block3": {
-        "title": "Kodowanie funkcji BMW – indywidualne ustawienia",
-        "desc": "W ramach usługi zajmujemy się m.in. aktywacją Apple CarPlay, zmianą ustawień komfortowych, dostosowaniem systemu multimedialnego, a także kodowaniem po wymianie akumulatora czy nowego modułu. Nasz serwis to idealne miejsce, jeśli interesuje Cię kodowanie BMW."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Profesjonalny serwis BMW – kodowanie i programowanie",
-        "desc": "Każde zlecenie realizujemy z najwyższą starannością, korzystając wyłącznie z oryginalnych lub sprawdzonych narzędzi. Jeżeli szukasz fachowców od programowania i kodowania BMW, skontaktuj się z nami – zapewnimy pełną obsługę oraz indywidualne dopasowanie funkcji Twojego samochodu."
+        "title": "",
+        "desc": ""
       }
     },
     "Conversion": {
-      "title": "Konwersja BMW z USA na EU – profesjonalny serwis",
+      "title": "Konwersja BMW z USA na wersję europejską",
+      "intro": "BMW sprowadzone ze Stanów może wymagać zarówno przeróbki lamp, jak i zmiany ustawień elektroniki. W BLS w Krakowie i w Wolicy pod Warszawą ustalamy zakres konwersji USA–EU na podstawie modelu i wyposażenia samochodu.",
       "block1": {
-        "title": "Specjalizujemy się w kompleksowej usłudze konwersja BMW USA – EU, która obejmuje pełne dostosowanie samochodów sprowadzonych z Ameryki do europejskich standardów.",
-        "desc": "Dzięki naszej wiedzy i doświadczeniu Twój BMW będzie w pełni zgodny z wymogami technicznymi i prawnymi obowiązującymi w Unii Europejskiej."
+        "title": "Reflektory, kierunkowskazy i światło przeciwmgielne",
+        "desc": "Sprawdzamy przednie reflektory oraz układ tylnych lamp. Dobieramy potrzebne zmiany w oświetleniu, w tym w kierunkowskazach i tylnym świetle przeciwmgielnym, a następnie kodujemy odpowiednie moduły."
       },
       "block2": {
-        "title": "Przeróbka świateł i elektroniki BMW z USA",
-        "desc": "Najczęstszym etapem jest zmiana oświetlenia BMW USA na EU, czyli dostosowanie reflektorów, świateł tylnych, kierunkowskazów oraz tylnych lamp przeciwmgielnych do europejskich norm. Oferujemy również programowanie i kodowanie BMW USA – EU, które pozwala na poprawne działanie systemów multimedialnych, nawigacji i liczników oraz radia."
+        "title": "Licznik, radio i nawigacja",
+        "desc": "Zmieniamy wskazania prędkości z mph na km/h, a temperatury ze stopni Fahrenheita na Celsjusza. Dostosowujemy ustawienia radia do europejskich częstotliwości oraz konfigurujemy multimedia i mapy nawigacji dla Europy. Jeśli część przeróbek wykonano już po sprowadzeniu auta, daj nam znać przy zapisie."
       },
       "block3": {
-        "title": "Dostosowanie licznika i systemów BMW",
-        "desc": "W ramach konwersji wykonujemy zmianę jednostek BMW USA – EU, m.in. prędkościomierza z mil na kilometry, temperatury z Fahrenheita na Celsjusze, a także ustawienia radia i map na wersję europejską. Wszystkie prace wykonujemy zgodnie z najwyższymi standardami serwisowymi."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Konwersja BMW USA Warszawa – pełna obsługa",
-        "desc": "Jeżeli sprowadziłeś auto z Ameryki i chcesz w pełni cieszyć się jego użytkowaniem w Europie, skorzystaj z naszej usługi. Profesjonalna konwersja BMW USA – EU to gwarancja bezpieczeństwa, zgodności z przepisami i komfortu jazdy. Skontaktuj się z nami i umów wizytę w serwisie."
+        "title": "",
+        "desc": ""
       }
     },
     "Przedzakupowy": {
-      "title": "Przegląd przedzakupowy BMW – pewność i bezpieczeństwo",
+      "title": "Sprawdzenie BMW przed zakupem",
+      "intro": "Masz już wybrane BMW i chcesz wiedzieć, ile będzie wymagało na początek? Umów przegląd przedzakupowy w Krakowie lub w Wolicy pod Warszawą. Sprawdzamy samochody z rynku europejskiego i egzemplarze sprowadzone z USA.",
       "block1": {
-        "title": "Przegląd przedzakupowy BMW – pewność i bezpieczeństwo",
-        "desc": "Zakup samochodu to poważna decyzja, dlatego warto skorzystać z profesjonalnej usługi przegląd przedzakupowy BMW. Dzięki szczegółowej weryfikacji stanu technicznego zyskujesz pewność, że wybrany pojazd jest w dobrym stanie i nie kryje kosztownych usterek."
+        "title": "Co sprawdzamy podczas oględzin",
+        "desc": "Oceniamy pracę silnika, stan zawieszenia i hamulców oraz działanie instalacji elektrycznej. Podłączamy tester diagnostyczny, odczytujemy błędy ze sterowników i zestawiamy wyniki ze stanem auta. Przeglądamy dostępną historię serwisową. W samochodzie z importu zwracamy też uwagę na zakres dostosowania do lokalnych wymagań."
       },
       "block2": {
-        "title": "Dokładna diagnostyka BMW przed zakupem",
-        "desc": "Podczas przeglądu BMW przed zakupem sprawdzamy m.in. układ elektryczny, silnik, zawieszenie, hamulce, elektronikę oraz historię serwisową auta. Korzystamy z profesjonalnych urządzeń diagnostycznych, które pozwalają wykryć nawet drobne nieprawidłowości, niewidoczne na pierwszy rzut oka."
+        "title": "",
+        "desc": "Po oględzinach omawiamy wykryte usterki i szacujemy koszt potrzebnych napraw. Dzięki temu jeszcze przed rozmową ze sprzedającym wiesz, jakie wydatki uwzględnić przy decyzji o zakupie."
       },
       "block3": {
-        "title": "Przegląd BMW z USA i Europy",
-        "desc": "Oferujemy również kompleksową kontrolę samochodów sprowadzanych zza granicy. Niezależnie od tego, czy jest to BMW z USA czy z rynku europejskiego, nasz zespół sprawdzi zgodność pojazdu z wymaganiami oraz oszacuje ewentualne koszty napraw."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Przegląd przedzakupowy BMW – dlaczego warto?",
-        "desc": "Z nami unikniesz nieprzewidzianych wydatków i ryzyka zakupu auta z ukrytymi wadami. Profesjonalny przegląd BMW przed zakupem to inwestycja w bezpieczeństwo i komfort. Skontaktuj się z nami i umów wizytę – pomożemy Ci podjąć świadomą decyzję przed zakupem Twojego BMW."
+        "title": "",
+        "desc": ""
       }
     },
     "Diagnostics": {
-      "title": "Kompleksowa diagnostyka BMW – pełna kontrola Twojego auta",
+      "title": "Diagnostyka komputerowa i mechaniczna BMW",
+      "intro": "Zapaliła się kontrolka silnika, skrzynia szarpie przy zmianie biegu albo co jakiś czas pojawia się komunikat o błędzie? Zapamiętaj, czy silnik był zimny i przy jakiej prędkości wystąpił objaw. Od tych informacji zaczynamy diagnostykę BMW w Krakowie i w Wolicy pod Warszawą.",
       "block1": {
-        "title": "Kompleksowa diagnostyka BMW – pełna kontrola Twojego auta",
-        "desc": "Nowoczesne samochody marki BMW są wyposażone w zaawansowane systemy elektroniczne i mechaniczne, dlatego regularna kompleksowa diagnostyka BMW jest kluczowa dla bezpieczeństwa i niezawodności pojazdu. Nasz serwis oferuje pełną kontrolę wszystkich układów, aby wykryć usterki zanim staną się poważnym problemem."
+        "title": "Co pokaże tester BMW",
+        "desc": "Odczytujemy pamięć błędów i parametry pracy sterowników. Sprawdzamy m.in. silnik, skrzynię biegów, ABS, poduszki powietrzne i moduły komfortu. Kod błędu wskazuje, który obwód lub układ trzeba sprawdzić. Dopiero wyniki pomiarów pozwalają zawęzić przyczynę usterki."
       },
       "block2": {
-        "title": "Profesjonalna diagnostyka komputerowa BMW",
-        "desc": "Dzięki oryginalnym testerom i specjalistycznemu sprzętowi wykonujemy dokładne sprawdzenie elektroniki i sterowników BMW. Odczytujemy błędy z komputera pokładowego, analizujemy pracę silnika, skrzyni biegów, układu ABS, poduszek powietrznych oraz modułów komfortu. To pozwala na szybkie i trafne wskazanie źródła problemu."
+        "title": "Kontrola auta w warsztacie",
+        "desc": "Kiedy problem dotyczy prowadzenia, hamowania lub hałasu spod auta, sprawdzamy również zawieszenie, hamulce i wydech. Przy usterkach elektrycznych kontrolujemy instalację. Po badaniu wyjaśniamy, co udało się ustalić i od jakiej naprawy warto zacząć."
       },
       "block3": {
-        "title": "Diagnostyka mechaniczna i elektryczna BMW",
-        "desc": "W ramach usługi przeprowadzamy również kontrolę układu zawieszenia, hamulców, układu wydechowego oraz instalacji elektrycznej. Nasz zespół specjalistów zapewnia kompleksową obsługę, dzięki czemu masz pewność, że Twój BMW jest w pełni sprawny i bezpieczny."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Kompleksowa diagnostyka BMW – dlaczego my?",
-        "desc": "Każdy przegląd realizujemy z najwyższą starannością, korzystając z wieloletniego doświadczenia i wiedzy o marce BMW. Profesjonalna kompleksowa diagnostyka BMW pozwala uniknąć kosztownych napraw i zapewnia spokój na lata. Skontaktuj się z nami i umów wizytę w naszym serwisie."
+        "title": "",
+        "desc": ""
       }
     },
     "Sterownikow": {
-      "title": "Aktualizacja sterowników BMW – nowoczesny serwis",
+      "title": "Aktualizacja oprogramowania i sterowników BMW",
+      "intro": "Jeśli multimedia w BMW zawieszają się lub telefon przestał łączyć się z autem, przyczyną może być wersja oprogramowania. Sprawdzamy objaw i obecną wersję systemu, zanim zaproponujemy aktualizację. Taką diagnostykę wykonujemy w Krakowie oraz w Wolicy pod Warszawą.",
       "block1": {
-        "title": "Aktualizacja sterowników BMW – nowoczesny serwis",
-        "desc": "Regularna aktualizacja sterowników BMW to klucz do niezawodności, bezpieczeństwa i pełnej funkcjonalności Twojego samochodu. Nowe wersje oprogramowania poprawiają pracę układów, eliminują błędy oraz dodają najnowsze funkcje producenta."
+        "title": "Które moduły można zaktualizować?",
+        "desc": "Programujemy m.in. sterowniki silnika, skrzyni biegów i ABS oraz moduły komfortu i multimediów. Zależnie od modelu i wersji producent przewiduje poprawki konkretnych błędów, zmiany w obsłudze urządzeń mobilnych lub wsparcie dla nowszych map nawigacji."
       },
       "block2": {
-        "title": "Dlaczego warto aktualizować sterowniki BMW?",
-        "desc": "Aktualizacje obejmują m.in. sterowniki silnika, skrzyni biegów, ABS, systemów multimedialnych i komfortu. Dzięki temu BMW działa płynniej, szybciej reaguje na polecenia i zużywa mniej paliwa. Aktualizacja sterowników pozwala również na zwiększenie kompatybilności z urządzeniami mobilnymi i mapami nawigacji."
+        "title": "",
+        "desc": "Do programowania używamy narzędzi diagnostycznych BMW i stosujemy procedurę przewidzianą dla danego pojazdu. Przy rezerwacji podaj model, rocznik i opisz problem. Jeśli na ekranie pojawia się komunikat, przyda się jego zdjęcie."
       },
       "block3": {
-        "title": "Profesjonalna aktualizacja oprogramowania BMW",
-        "desc": "W naszym serwisie korzystamy z oryginalnych narzędzi diagnostycznych, które gwarantują bezpieczną i skuteczną aktualizację. Każdy proces programowania i aktualizacji BMW wykonujemy zgodnie z procedurami producenta, co eliminuje ryzyko błędów i zapewnia pełną ochronę systemów pojazdu."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Aktualizacja sterowników BMW – gwarancja jakości",
-        "desc": "Jeśli zauważyłeś problemy z elektroniką, wolne działanie systemów lub chcesz mieć pewność, że Twoje BMW korzysta z najnowszych rozwiązań, skontaktuj się z nami. Profesjonalna aktualizacja sterowników BMW w Warszawie to inwestycja w komfort, bezpieczeństwo i bezawaryjną jazdę."
+        "title": "",
+        "desc": ""
       }
     },
     "Doposazenie": {
-      "title": "Doposażenie BMW – więcej komfortu i nowoczesnych funkcji",
+      "title": "Doposażenie BMW. Montaż i kodowanie wyposażenia",
+      "intro": "Chcesz dołożyć kamerę cofania, bo Twoje BMW ma tylko czujniki parkowania? A może planujesz rozbudowę nagłośnienia? Przed zamówieniem części sprawdzamy fabryczną konfigurację samochodu. Dzięki temu wiadomo, które elementy można zachować, a które trzeba dołożyć lub wymienić.",
       "block1": {
-        "title": "Doposażenie BMW – więcej komfortu i nowoczesnych funkcji",
-        "desc": "Oferujemy profesjonalne doposażenie samochodu BMW, które pozwala rozbudować Twój pojazd o brakujące funkcje i systemy. Dzięki temu możesz cieszyć się wygodą i technologią dostępną w najnowszych modelach, bez konieczności wymiany auta."
+        "title": "Kamery, oświetlenie i multimedia",
+        "desc": "Montujemy kamery cofania i zestawy kamer 360°, czujniki parkowania, tempomaty, oświetlenie LED oraz nagłośnienie premium. Sprawdzamy też możliwość aktywacji Apple CarPlay w obecnej jednostce multimedialnej."
       },
       "block2": {
-        "title": "Najczęściej wybierane doposażenia BMW",
-        "desc": "Realizujemy m.in. montaż kamer cofania i systemów 360°, czujników parkowania, tempomatu, świateł LED, nagłośnienia premium, a także aktywację ukrytych funkcji w systemie multimedialnym typu Apple Carplay. Każde doposażenie BMW wykonujemy zgodnie z zaleceniami producenta."
+        "title": "",
+        "desc": "Po montażu programujemy i kodujemy moduły, które mają współpracować z nowym wyposażeniem. Doposażenie BMW możesz omówić z warsztatem w Krakowie lub z BLS Select w Wolicy pod Warszawą. Podaj model, rocznik i funkcję, na której Ci zależy."
       },
       "block3": {
-        "title": "Profesjonalny montaż i kodowanie BMW",
-        "desc": "Doposażenie samochodu często wymaga nie tylko instalacji nowych podzespołów, ale też programowania i kodowania BMW. Nasz serwis dysponuje oryginalnym sprzętem diagnostycznym, dzięki czemu wszystkie funkcje działają jak w fabrycznych konfiguracjach."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Doposażenie samochodu BMW – dlaczego my?",
-        "desc": "Stawiamy na indywidualne podejście i najwyższą jakość usług. Jeśli szukasz miejsca, gdzie profesjonalnie wykonasz doposażenie BMW, skontaktuj się z nami – sprawimy, że Twój samochód zyska nowe możliwości i jeszcze większy komfort jazdy."
+        "title": "",
+        "desc": ""
       }
     },
     "Powypadkowe": {
-      "title": "Naprawy powypadkowe BMW – profesjonalna obsługa",
+      "title": "Naprawy powypadkowe BMW. Mechanika i elektronika",
+      "intro": "Po kolizji nawet niewielkie uszkodzenie z zewnątrz może iść w parze z problemem mechanicznym lub elektrycznym. W Krakowie i w Wolicy pod Warszawą diagnozujemy BMW po wypadkach, ustalamy zakres uszkodzeń i wykonujemy naprawy mechaniczne oraz elektroniczne.",
       "block1": {
-        "title": "Naprawy powypadkowe BMW – kompleksowa obsługa",
-        "desc": "W BLS Service specjalizujemy się w kompleksowej obsłudze napraw powypadkowych samochodów marki BMW, koncentrując się na precyzyjnej diagnostyce i naprawach mechanicznych oraz elektronicznych. Naszym celem jest przywrócenie Twojego auta do pełnej sprawności i bezpieczeństwa, bez konieczności malowania czy prostowania karoserii — nie wykonujemy usług lakierniczych ani blacharskich."
+        "title": "Jak wygląda zakres prac",
+        "desc": "Sprawdzamy podzespoły, które mogły ucierpieć przy uderzeniu. Po naprawie kontrolujemy ich działanie i omawiamy, jakie prace jeszcze pozostały. Jeśli samochód wymaga prostowania karoserii lub lakierowania, ten etap trzeba zlecić warsztatowi blacharsko-lakierniczemu."
       },
       "block2": {
-        "title": "Pełna sprawność i bezpieczeństwo po naprawach",
-        "desc": "Nasze podejście skupia się na tym, by auto po naprawach mechanicznych było w pełni sprawne i bezpieczne, gotowe do dalszej eksploatacji lub do przekazania do dalszych prac blacharsko-lakierniczych. Dzięki temu możesz mieć pewność, że wszystkie kluczowe podzespoły działają bez zarzutu i spełniają najwyższe standardy BMW."
+        "title": "Dokumentacja dla ubezpieczyciela",
+        "desc": "Pomagamy ocenić zakres napraw i przygotować dokumentację potrzebną do zgłoszenia szkody. Przy pierwszym kontakcie opisz przebieg kolizji i daj znać, czy ubezpieczyciel przeprowadził już oględziny."
       },
       "block3": {
-        "title": "Wsparcie formalne i dokumentacja szkody",
-        "desc": "Zapewniamy także profesjonalne wsparcie w kwestiach formalnych związanych z likwidacją szkody — pomagamy w ocenie zakresu napraw i dokumentacji niezbędnej do zgłoszenia szkody do ubezpieczyciela."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "BLS Service – rzetelność i indywidualne podejście",
-        "desc": "Jeśli Twój BMW uległ wypadkowi lub kolizji i potrzebujesz fachowego wsparcia naprawczego, zapraszamy do kontaktu z BLS Service. Gwarantujemy rzetelność, uczciwość i indywidualne podejście do każdego auta oraz klienta."
+        "title": "",
+        "desc": ""
       }
     },
     "Alarmy": {
-      "title": "Alarm Sowa ATS 02 – profesjonalny montaż w BMW",
+      "title": "Zabezpieczenie BMW przed kradzieżą. Alarm SOWA ATS02 i immobilizer SSI01",
+      "intro": "W BLS w Krakowie i w Wolicy pod Warszawą montujemy oraz konfigurujemy zabezpieczenia SOWA do BMW. Dobór systemu zależy m.in. od tego, czy chcesz otrzymywać powiadomienia o zdarzeniach, chronić dostęp przez złącze diagnostyczne czy dodatkowo autoryzować rozruch.",
       "block1": {
-        "title": "Oferujemy montaż i konfigurację alarmu Sowa ATS 02 do BMW",
-        "desc": "Instalujemy system SOWA ATS02 – zaawansowany alarm dedykowany do BMW, zapewniający najwyższy poziom ochrony przed kradzieżą i manipulacją OBD."
+        "title": "Alarm SOWA ATS02",
+        "desc": "ATS02 współpracuje z fabryczną elektroniką BMW przez magistralę CAN, w tym z modułem CAS lub BDC. System chroni port OBD i rejestruje próby odczytu oraz kasowania błędów. Prowadzi historię alarmów i obsługuje powiadomienia GSM/SMS. Opcjonalny moduł GPS/GPRS umożliwia sprawdzenie położenia auta w aplikacji. Przy konfiguracji możemy też zweryfikować przypisane klucze, zarejestrować nowy lub zablokować skradziony."
       },
       "block2": {
-        "title": "Dlaczego warto wybrać alarm Sowa ATS 02?",
-        "desc": "System ten wyróżnia nowoczesną technologią z użyciem tylko oryginalnych części BMW. Ochrona OBD: blokada portu, rejestracja prób odczytu i kasowania błędów; Autodiagnostyka: monitoring stanu 24/7, historia alarmów, powiadomienia SMS/GSM; Integracja z CAN-Bus: synchronizacja z immobilizerem, modułem CAS/BDC, bez konieczności dodatkowych przycisków; Lokalizacja GPS/GPRS: opcjonalny moduł śledzenia pojazdu, dostęp przez aplikację mobilną; Zarządzanie kluczami: programowanie i weryfikacja kluczy, rejestracja nowych i blokada skradzionych."
+        "title": "Immobilizer SOWA SSI01",
+        "desc": "SSI01 wymaga podania indywidualnego kodu PIN przed uruchomieniem silnika. Integrujemy go z elektroniką samochodu bez przecinania fabrycznej wiązki przewodów. Przy zapisie podaj model i rocznik BMW, żebyśmy mogli sprawdzić odpowiednią konfigurację."
       },
       "block3": {
-        "title": "Montaż imobilazera SOWA SSI 01 BMW",
-        "desc": "Sowa SSI 01 to zaawansowany immobilizer, który chroni pojazd przed kradzieżą, blokując uruchomienie silnika bez wprowadzenia unikalnego PIN-u. Jest zintegrowany z elektroniką samochodu, zapewniając pełną kompatybilność z systemami BMW. Instalacja jest bezinwazyjna, nie wpływa na gwarancję pojazdu i nie wymaga cięcia oryginalnych przewodów. Sowa SSI 01 to niezawodne rozwiązanie, które zwiększa bezpieczeństwo pojazdu i stanowi skuteczną ochronę przed kradzieżą."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Alarm Sowa ATS 02 BMW – pełna ochrona Twojego auta",
-        "desc": "Oddając samochód w nasze ręce, zyskujesz pewność, że montaż zostanie wykonany szybko, bezpiecznie i zgodnie z najwyższymi standardami. Jeśli interesuje Cię instalacja alarmu Sowa ATS 02 do BMW, skontaktuj się z nami – zadbamy o bezpieczeństwo Twojego pojazdu."
+        "title": "",
+        "desc": ""
       }
     },
     "Wulkanizacja": {
-      "title": "Wymiana opon BMW – szybka i profesjonalna obsługa",
+      "title": "Wymiana opon i wyważanie kół BMW",
+      "intro": "Na sezonową wymianę opon zapraszamy do Krakowa oraz do Wolicy pod Warszawą. Przy zmianie kompletu z zimowego na letni lub odwrotnie sprawdzamy stan ogumienia i felg. Po montażu wyważamy koła. Jeśli wcześniej kierownica drżała przy określonej prędkości, powiedz nam o tym przed rozpoczęciem pracy.",
       "block1": {
-        "title": "Oferujemy kompleksową usługę wymiana opon BMW, pomóc przy zakupie opon, opony na tor (slick i semi-slick).",
-        "desc": "Nasi specjaliści zapewniają precyzyjny montaż, wyważanie kół oraz kontrolę stanu technicznego opon i felg, co gwarantuje pełne bezpieczeństwo i komfort jazdy."
+        "title": "Dobór opon na drogę i tor",
+        "desc": "Pomagamy przy zakupie nowego kompletu. Do codziennej jazdy dobieramy opony do auta i sposobu użytkowania. Na wyjazdy torowe pomagamy wybrać ogumienie typu slick lub semi-slick zależnie od warunków jazdy."
       },
       "block2": {
-        "title": "Sezonowa wymiana opon BMW",
-        "desc": "Zajmujemy się zarówno wymianą opon zimowych BMW na letnie, jak i odwrotnie. Używamy profesjonalnego sprzętu, który pozwala na szybkie i bezpieczne przeprowadzenie całej procedury. Dzięki temu masz pewność, że Twój samochód prowadzi się stabilnie i zużywa mniej paliwa."
+        "title": "Przechowywanie opon po sezonie",
+        "desc": "Zdjęty komplet możesz zostawić na przechowanie. Opony czekają na kolejny sezon w suchym, chłodnym miejscu. Przy rezerwacji terminu zaznacz, czy przywozisz swój komplet, czy chcesz skorzystać również z przechowalni."
       },
       "block3": {
-        "title": "Przechowywanie opon BMW – wygodne rozwiązanie",
-        "desc": "Dla naszych klientów oferujemy również usługę przechowywania opon BMW. Twoje ogumienie przechowywane jest w odpowiednich warunkach – suchych, chłodnych i bezpiecznych, co wydłuża jego żywotność i sprawia, że opony są gotowe do ponownego użycia w idealnym stanie."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Wymiana i przechowywanie opon BMW – dlaczego my?",
-        "desc": "Decydując się na nasz serwis, oszczędzasz czas i miejsce, a jednocześnie masz pewność, że Twoje opony są w dobrych rękach. Profesjonalna wymiana opon BMW z możliwością przechowywania to pełna wygoda,bezpieczeństwo i gwarancja jakości."
+        "title": "",
+        "desc": ""
       }
     },
     "CzyszczenieDolotu": {
-      "title": "Czyszczenie kanałów dolotowych łupinami orzecha włoskiego BMW N47 / B47 / N57 / B57 ",
+      "title": "Czyszczenie dolotu BMW metodą walnut blasting",
+      "intro": "W silnikach Diesla BMW N47, B47, N57 i B57 osad potrafi zwęzić kanały dolotowe. Podobny problem występuje także w silnikach benzynowych z wtryskiem bezpośrednim. W BLS w Krakowie i w Wolicy pod Warszawą czyścimy kolektor ssący oraz kanały dolotowe w głowicy.",
       "block1": {
-        "title": "Metoda czyszczenia jest w 100% bezpieczna dla silnika",
-        "desc": "Сzyszczenie całego układu dolotowego przynajmniej co 80 - 100 000 km, to kluczowa procedura serwisowa w samochodach BMW.Jeśli układ EGR ulega awarii, proces zanieczyszczenia może wystąpić znacznie wcześniej. "
+        "title": "Na czym polega czyszczenie łupinami orzecha?",
+        "desc": "Do usuwania nagaru z kanałów używamy urządzenia do czyszczenia granulatem z łupin orzecha włoskiego. Celem jest przywrócenie prawidłowego przepływu powietrza. Przy okazji oceniamy stan dostępnych podzespołów, szczególnie jeśli osad pojawił się ponownie po krótkim przebiegu."
       },
       "block2": {
-        "title": "Oferujemy profesjonalne czyszczenie kolektora ssącego oraz kanałów dolotowych głowicy BMW. ",
-        "desc": "Nasze usługi wykonujemy za pomocą rekomendowanego przez BMW urządzenia, które umożliwia skuteczne i bezpieczne oczyszczanie elementów silnika. Do czyszczenia używamy łupiny orzecha, które są bezpieczne dla jednostki napędowej."
+        "title": "Kiedy sprawdzić kolektor ssący?",
+        "desc": "Przebieg rzędu 80–100 tys. km to dobry moment, by porozmawiać o kontroli dolotu. Przy niesprawnym układzie EGR zanieczyszczenia mogą pojawić się znacznie wcześniej. O potrzebie czyszczenia decydujemy po ocenie stanu dolotu w konkretnym silniku."
       },
       "block3": {
-        "title": "Dlaczego warto?",
-        "desc": "Zanieczyszczenia w kolektorze ssącym i kanałach dolotowych mogą znacząco wpłynąć na pracę silnika. Regularne czyszczenie przywraca prawidłowy przepływ powietrza i paliwa, co przekłada się na lepszą dynamikę, moc oraz zmniejszenie zużycia paliwa"
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "W trakcie przeprowadzania prac oceniamy również ogólny stan podzespołów silnika.",
-        "desc": "Ten problem występuje przeważnie w silnikach diesla (N47 / B47 / N57 / B57) także i w benzynowych z wtryskiem bezpośrednim."
+        "title": "",
+        "desc": ""
       }
     },
     "Rozrząd": {
-      "title": "Wymiana rozrządu w BMW – kluczowa procedura serwisowa",
+      "title": "Kontrola i wymiana łańcucha rozrządu w BMW",
+      "intro": "Metaliczny hałas przy rozruchu, problemy z uruchomieniem silnika lub spadek mocy warto zgłosić do diagnostyki. Same objawy mają różne przyczyny. Przy rezerwacji podaj oznaczenie silnika, przebieg i informację, czy rozrząd był już wymieniany.",
       "block1": {
-        "title": "Wymiana rozrządu w BMW – kiedy warto zacząć kontrolować?",
-        "desc": "W BMW wymiana rozrządu jest zalecana po 150 000 km, jednak kontrolować stan rozrządu warto już po 100 000 km. Regularna weryfikacja stanu rozrządu pozwala wykryć ewentualne problemy na wczesnym etapie i zapobiec kosztownym awariom silnika. "
+        "title": "Które silniki obsługujemy?",
+        "desc": "Sprawdzamy napęd rozrządu m.in. w dieslach BMW N47, N57, B47 i B57 oraz w silnikach benzynowych N20, N55, B48 i B58. Zakres kontroli i decyzja o wymianie zależą od konstrukcji silnika, historii obsługi i stanu podzespołów."
       },
       "block2": {
-        "title": "Dlaczego warto regularnie sprawdzać stan rozrządu w BMW?",
-        "desc": "Regularne sprawdzanie stanu rozrządu jest kluczowe dla uniknięcia poważnych uszkodzeń silnika w każdym modelu BMW. Zbagatelizowanie problemów z rozrządem może prowadzić do kosztownych napraw i całkowitej awarii silnika. Bez względu na to, czy masz silnik N47, N57, B47, B57, N55, N20, B48, B58, regularna kontrola rozrządu jest niezbędna do zapewnienia prawidłowej pracy jednostki napędowej."
+        "title": "Kiedy umówić kontrolę rozrządu?",
+        "desc": "Jeśli Twoje BMW przekroczyło 100 tys. km i historia rozrządu jest nieznana, warto omówić kontrolę. Przy 150 tys. km o ewentualnej wymianie nadal decyduje stan konkretnego silnika. Jeżeli pojawił się nietypowy hałas, zgłoś go bez względu na przebieg. Kontrolę rozrządu możesz umówić w Krakowie lub w Wolicy pod Warszawą."
       },
       "block3": {
-        "title": "Jakie silniki BMW wymagają kontroli rozrządu?",
-        "desc": "N47 i N57 – silniki Diesla, które wymagają regularnej kontroli, aby uniknąć problemów z rozrządem, szczególnie w starszych modelach. B47 i B57 – nowoczesne silniki Diesla, które oferują lepszą wydajność paliwową i mniejsze emisje spalin, ale wymagają utrzymania w dobrym stanie. N55 i N20 – silniki benzynowe o doskonałej dynamice, które także wymagają staranności w utrzymaniu rozrządu, by uniknąć uszkodzeń. B48 i B58 – nowoczesne silniki BMW, które oferują wysoką wydajność i osiągi, ale wymagają regularnej kontroli rozrządu."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Kiedy wymienić rozrząd w BMW?",
-        "desc": "Po 100 000 km – rozpocznij kontrolę stanu rozrządu, aby uniknąć kosztownych napraw w przyszłości. \n Po 150 000 km – wymiana rozrządu zgodnie z zaleceniami producenta.Zauważenie problemów z dźwiękami, mocą czy rozruchem silnika – natychmiastowa kontrola i diagnoza rozrządu."
+        "title": "",
+        "desc": ""
       }
     },
     "tor": {
-      "title": "Przygotowanie auta do jazdy na torze – co oferujemy?",
+      "title": "Przygotowanie BMW na tor i track day",
+      "intro": "Inaczej przygotowujemy samochód na kilka sesji w sezonie, a inaczej auto budowane do wyścigów. Zacznijmy od tego, gdzie jeździsz, na jakich oponach i co chcesz poprawić. Zakres przygotowania auta na tor możesz omówić w BLS Service w Krakowie lub BLS Select w Wolicy pod Warszawą.",
       "block1": {
-        "title": "Przygotowanie auta do wyścigów",
-        "desc": "W BLS Service Kraków oferujemy kompleksowe przygotowanie auta do wyścigów, które obejmuje wszystkie niezbędne modyfikacje, aby zapewnić pojazdowi maksymalną wydajność na torze wyścigowym. Nasi specjaliści pomogą dostosować Twój samochód do warunków torowych, zapewniając mu wysoką dynamikę, stabilność i bezpieczeństwo na każdym torze."
+        "title": "Hamulce, zawieszenie i opony",
+        "desc": "Dobieramy sportowe tarcze i klocki hamulcowe oraz amortyzatory i sprężyny. Ustalamy wysokość zawieszenia i pomagamy dobrać opony torowe typu slick lub semi-slick do warunków, w jakich auto będzie jeździć."
       },
       "block2": {
-        "title": "Podstawowe modyfikacje, które wykonujemy",
-        "desc": "Silnik – Wykonujemy chip tuning, instalujemy turbo lub kompresor, a także modyfikujemy układy wlotowe oraz wydechowe. Zawieszenie – Wymieniamy standardowe zawieszenie na sportowe amortyzatory i sprężyny, które poprawiają trzymanie drogi i stabilność w zakrętach, co jest niezbędne na torze. Układ hamulcowy – Instalujemy sportowe tarcze hamulcowe i klocki hamulcowe, które zapewniają szybkie i skuteczne hamowanie przy dużych prędkościach. Opony – Dobieramy opony wyścigowe odpowiednie do warunków torowych, takie jak slicki lub semi-slicki, które zapewniają maksymalną przyczepność i stabilność."
+        "title": "Silnik, aerodynamika i masa",
+        "desc": "W zależności od projektu wykonujemy chip tuning, modyfikujemy dolot i wydech, montujemy turbosprężarkę lub kompresor. Przy większej przebudowie dobieramy spoiler, dyfuzor i lekkie elementy z włókna węglowego. Rozpatrujemy je razem z ustawieniem zawieszenia i przeznaczeniem samochodu."
       },
       "block3": {
-        "title": "Modyfikacje aerodynamiczne w samochodach wyścigowych",
-        "desc": "Spoilery i dyfuzory – Instalujemy spoiler i dyfuzory, które poprawiają aerodynamikę auta, zwiększając przyczepność i stabilność przy wysokich prędkościach na torze.Obniżenie zawieszenia – Obniżamy samochód, co poprawia jego aerodynamikę, zmniejsza opór powietrza i zapewnia lepszą stabilność w zakrętach. Lekkie materiały – Używamy lekkich materiałów (włókno węglowe), co zmniejsza wagę pojazdu i poprawia jego dynamikę oraz przyspieszenie."
+        "title": "Wyposażenie bezpieczeństwa",
+        "desc": "Przygotowując auto wyścigowe, ustalamy zakres montażu pałąka (rollbaru) lub klatki bezpieczeństwa, fotela wyścigowego, sześciopunktowych pasów i systemu gaśniczego. Jeśli planujesz starty w określonej serii, podaj ją już przy pierwszej rozmowie."
       },
       "block4": {
-        "title": "Bezpieczeństwo na torze – kluczowe zmiany w samochodzie",
-        "desc": "Rollbar i klatka bezpieczeństwa – Instalujemy klatkę bezpieczeństwa oraz rollbar, które zapewniają ochronę kierowcy w przypadku przewrócenia się pojazdu lub wypadku. Fotel wyścigowy i pasy bezpieczeństwa – Montujemy fotel wyścigowy oraz pasy bezpieczeństwa 6-punktowe, które zapewniają kierowcy pełną stabilność podczas intensywnych manewrów. System gaśniczy – Instalujemy system gaśniczy, który zapewnia bezpieczeństwo w przypadku pożaru samochodu."
+        "title": "",
+        "desc": ""
       }
     }
   }

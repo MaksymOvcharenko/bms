@@ -106,288 +106,305 @@
   "Services": {
     "Mechanical": {
       "engine": {
-        "title": "Mechanical service — BLS experience and professionalism",
-        "desc1": "We provide comprehensive automotive mechanical services.",
-        "desc2": "We combine years of experience with modern BMW-compatible equipment. Our services include diagnostics, repairs, turbocharger regeneration and DPF cleaning."
+        "title": "BMW, MINI and Rolls-Royce servicing and mechanical repairs",
+        "desc1": "If your car is due for an oil change, tell us the model, engine and mileage when you book. We’ll select the oil and filters and check which other fluids are due for replacement. You can book a service at BLS Service in Kraków or BLS Select in Wolica near Warsaw.",
+        "desc2": ""
       },
       "engineDetail": {
-        "title": "Engine service — power and optimum performance",
-        "text": "From routine maintenance to complex repairs, precise diagnostics help identify faults early. Timing-system work is performed with particular care."
+        "title": "Engine, turbocharger and exhaust repairs",
+        "text": "When an engine loses power, we start by finding the cause. The work might involve an engine repair, timing system service or turbocharger reconditioning. We also clean and replace diesel particulate filters (DPFs) and repair exhaust systems, including centre and rear silencers."
       },
       "suspension": {
-        "title": "Suspension — comfort and stability",
-        "text": "We diagnose and repair suspension systems, including dampers, springs and chassis components, to restore safe and predictable handling."
+        "title": "Suspension and running gear",
+        "text": "If you hear a knock over bumps or the car feels less settled on the road, we’ll inspect the suspension. We replace worn shock absorbers, springs and other suspension components. We also service BMW Motorrad motorcycles. When booking a bike, tell us the model and what work it needs."
       },
       "oil": {
-        "title": "Oil, filter and fluid replacement",
-        "text": "Regular oil and fluid changes are essential for engine life. We use suitable products and follow manufacturer procedures."
+        "title": "",
+        "text": ""
       },
       "exhaust": {
-        "title": "Exhaust and silencer service",
-        "text": "We repair complete exhaust systems, including DPF replacement and cleaning as well as centre and rear silencers."
+        "title": "",
+        "text": ""
       }
     },
     "Electrical": {
-      "title": "Automotive electrical services",
-      "intro": "We diagnose and repair electrical systems, electronics and wiring in current and older BMW models using professional ISTA tools and quality measuring equipment.",
+      "title": "BMW auto electrician in Kraków and near Warsaw",
+      "intro": "Does the central locking sometimes stop responding? Does a headlight go out while you’re driving, or does the starter only work intermittently? Tell us when it happens. Those details help us reproduce the fault, especially if everything works when the car arrives.",
       "engine": {
-        "title": "BMW auto electrician — expert diagnostics",
-        "desc": "We repair alternators, starters, comfort modules, lighting, central locking and engine control units using proven parts and procedures."
+        "title": "BMW electrical fault diagnosis and wiring repairs",
+        "desc": "We use a multimeter to test power supplies, wiring and circuits, and BMW diagnostic tools such as ISTA/D to read control unit data. We also use ISTA/P to program older models. We work on E, F, G and U generations. Repairs cover starting and charging systems, lights, central locking, comfort modules and engine management."
       },
       "suspension": {
-        "title": "BMW electrical-system repair",
-        "desc": "Our specialists service older E and F series as well as current G and U series with a focus on safety and reliability."
+        "title": "",
+        "desc": "After the repair, we test the circuit and carry out any necessary calibrations. If the fault occurs on the move, we road-test the car. We document the work with photos and a technical report. Book at our workshop on ul. Skręcona in Kraków or in Wolica near Warsaw."
       },
       "service": {
-        "title": "Electrical service you can rely on",
-        "desc": "Every repair starts with computer diagnostics and circuit testing, followed by calibration, a road test and clear documentation."
+        "title": "",
+        "desc": ""
+      },
+      "exhaust": {
+        "title": "",
+        "text": ""
       }
     },
     "Tuning": {
-      "title": "BMW tuning and performance upgrades",
+      "title": "BMW tuning for engines, gearboxes and supporting hardware",
+      "intro": "Do you want a sharper throttle response, or would you like the automatic gearbox to downshift sooner? Those are two different changes. At BLS Service in Kraków and BLS Select in Wolica near Warsaw, we plan the work around your engine, gearbox and how you drive.",
       "block1": {
-        "title": "Professional BMW tuning and personalisation",
-        "desc": "We provide carefully selected performance upgrades, calibration and hardware solutions tailored to the vehicle and driver."
+        "title": "BMW engine remapping and hardware upgrades",
+        "desc": "We use tools including bootmod3 for engine tuning. We check the engine control unit (ECU) version to see whether it needs unlocking, then match the power and torque targets to the hardware fitted. We also install hybrid turbochargers, Eventuri intakes, exhaust components including downpipes, sports suspension and accessories."
       },
       "block2": {
-        "title": "Safe chip tuning for more power and torque",
-        "desc": "We provide carefully selected performance upgrades, calibration and hardware solutions tailored to the vehicle and driver."
+        "title": "Gearbox tuning with xHP",
+        "desc": "We use xHP Flashtool on supported versions of the ZF 6HP, ZF 8HP and seven-speed DCT. For ZF gearboxes, we select one of three stages to suit the shift behaviour you want. If your car is under warranty, check the terms that apply to your vehicle before making any modifications."
       },
       "block3": {
-        "title": "xHP transmission tuning",
-        "desc": "We provide carefully selected performance upgrades, calibration and hardware solutions tailored to the vehicle and driver."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "ECU tuning with bootmod",
-        "desc": "We provide carefully selected performance upgrades, calibration and hardware solutions tailored to the vehicle and driver."
+        "title": "",
+        "desc": ""
       }
     },
     "Kodowanie": {
       "title": "BMW coding and programming",
+      "intro": "A replacement control unit may need software installed and coding to match your BMW’s equipment. When we replace a battery, we register the new one. If its type or capacity has changed, we also check whether coding is needed.",
       "block1": {
-        "title": "Professional feature coding",
-        "desc": "We activate supported functions, update modules and configure vehicle systems with BMW-compatible diagnostic tools."
+        "title": "Apple CarPlay, infotainment and comfort settings",
+        "desc": "Tell us your model and year if you want Apple CarPlay, traffic sign recognition or a change to the comfort settings. We’ll check the equipment fitted, including the infotainment head unit, such as MGU. The unit and the rest of the hardware determine which functions we can enable through coding alone."
       },
       "block2": {
-        "title": "BMW module programming",
-        "desc": "We activate supported functions, update modules and configure vehicle systems with BMW-compatible diagnostic tools."
+        "title": "",
+        "desc": "We program and update control units using the procedure for your BMW. Book coding in Kraków or in Wolica near Warsaw. Tell us which function you’d like to activate or give us the part number of the module you’ve replaced."
       },
       "block3": {
-        "title": "Individual comfort and multimedia settings",
-        "desc": "We activate supported functions, update modules and configure vehicle systems with BMW-compatible diagnostic tools."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Manufacturer-compatible coding service",
-        "desc": "We activate supported functions, update modules and configure vehicle systems with BMW-compatible diagnostic tools."
+        "title": "",
+        "desc": ""
       }
     },
     "Conversion": {
-      "title": "BMW USA to EU conversion",
+      "title": "US-to-EU conversion for BMW imports",
+      "intro": "A BMW imported from the US may need changes to its lights and electronic settings. At BLS in Kraków and in Wolica near Warsaw, we work out what needs converting from the model and the equipment fitted.",
       "block1": {
-        "title": "Complete European adaptation",
-        "desc": "We adapt imported vehicles to European technical, lighting, unit, radio, navigation and legal requirements."
+        "title": "Headlights, indicators and rear fog lights",
+        "desc": "We inspect the headlights and rear light configuration, identify the changes needed to the lighting, including the indicators and rear fog light, and code the relevant modules."
       },
       "block2": {
-        "title": "Lighting and electronics conversion",
-        "desc": "We adapt imported vehicles to European technical, lighting, unit, radio, navigation and legal requirements."
+        "title": "Instruments, radio and navigation",
+        "desc": "We change the speed display from mph to km/h and the temperature display from Fahrenheit to Celsius. We configure the radio for European frequencies and adapt the infotainment and navigation systems for European maps. If some conversion work has already been done since the car arrived, let us know when you book."
       },
       "block3": {
-        "title": "Instrument cluster and system adaptation",
-        "desc": "We adapt imported vehicles to European technical, lighting, unit, radio, navigation and legal requirements."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Compliant and convenient European operation",
-        "desc": "We adapt imported vehicles to European technical, lighting, unit, radio, navigation and legal requirements."
+        "title": "",
+        "desc": ""
       }
     },
     "Przedzakupowy": {
       "title": "BMW pre-purchase inspection",
+      "intro": "Found a BMW you like and want to know what it might cost to put right? Book a pre-purchase inspection in Kraków or in Wolica near Warsaw. We inspect European-market cars and US imports.",
       "block1": {
-        "title": "Confidence before you buy",
-        "desc": "We inspect key mechanical and electronic systems, service history and potential repair costs before purchase."
+        "title": "What we check before you buy",
+        "desc": "We assess how the engine runs, inspect the suspension and brakes, and check the electrics. We connect a diagnostic tester, read the fault codes stored in the control units and compare them with what we find on the car. We review the available service history. On imports, we also check what has been done to adapt the vehicle to local requirements."
       },
       "block2": {
-        "title": "Detailed computer and mechanical diagnostics",
-        "desc": "We inspect key mechanical and electronic systems, service history and potential repair costs before purchase."
+        "title": "",
+        "desc": "After the inspection, we explain the faults we’ve found and estimate the cost of repairs. That gives you figures to work with when you speak to the seller and decide whether to buy."
       },
       "block3": {
-        "title": "Inspection of vehicles from the USA and Europe",
-        "desc": "We inspect key mechanical and electronic systems, service history and potential repair costs before purchase."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "An informed buying decision",
-        "desc": "We inspect key mechanical and electronic systems, service history and potential repair costs before purchase."
+        "title": "",
+        "desc": ""
       }
     },
     "Diagnostics": {
-      "title": "Comprehensive BMW diagnostics",
+      "title": "BMW computer diagnostics and mechanical fault finding",
+      "intro": "Has the engine warning light come on? Does the gearbox jerk when it shifts, or does a warning message appear from time to time? Note whether the engine was cold and how fast you were driving when it happened. That’s where we start at our workshops in Kraków and Wolica near Warsaw.",
       "block1": {
-        "title": "Full control of vehicle condition",
-        "desc": "Original diagnostic tools and careful physical checks help us find faults early and avoid unnecessary repairs."
+        "title": "What a BMW diagnostic scan tells us",
+        "desc": "We read stored fault codes and live data from the control units. We check systems including the engine, gearbox, ABS, airbags and comfort modules. A fault code points us towards a circuit or system. Follow-up measurements help narrow down the cause."
       },
       "block2": {
-        "title": "Professional computer diagnostics",
-        "desc": "Original diagnostic tools and careful physical checks help us find faults early and avoid unnecessary repairs."
+        "title": "Checks in the workshop",
+        "desc": "If the issue affects handling or braking, or you hear a noise from underneath the car, we also inspect the suspension, brakes and exhaust. For electrical faults, we test the wiring. Afterwards, we explain what the checks showed and which repair makes sense to tackle first."
       },
       "block3": {
-        "title": "Mechanical and electrical checks",
-        "desc": "Original diagnostic tools and careful physical checks help us find faults early and avoid unnecessary repairs."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Experience you can rely on",
-        "desc": "Original diagnostic tools and careful physical checks help us find faults early and avoid unnecessary repairs."
+        "title": "",
+        "desc": ""
       }
     },
     "Sterownikow": {
-      "title": "BMW control unit software updates",
+      "title": "BMW software and control unit updates",
+      "intro": "If your BMW’s infotainment system freezes or your phone no longer connects, the installed software version may be a factor. We check the fault and the current version before recommending an update. We carry out these checks in Kraków and in Wolica near Warsaw.",
       "block1": {
-        "title": "Modern BMW software service",
-        "desc": "Manufacturer-compatible software updates improve reliability, compatibility, functionality and system response."
+        "title": "Which modules can be updated?",
+        "desc": "We program engine, gearbox and ABS control units, as well as comfort and infotainment modules. Depending on the model and software version, a manufacturer’s update may fix a specific fault, change mobile device support or add compatibility with newer navigation maps."
       },
       "block2": {
-        "title": "Benefits of current control-unit software",
-        "desc": "Manufacturer-compatible software updates improve reliability, compatibility, functionality and system response."
+        "title": "",
+        "desc": "We use BMW diagnostic tools and follow the programming procedure for the vehicle. When booking, tell us the model, year and what’s going wrong. If there’s a message on the display, a photo of it is useful."
       },
       "block3": {
-        "title": "Safe professional programming",
-        "desc": "Manufacturer-compatible software updates improve reliability, compatibility, functionality and system response."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Reliable and stable system operation",
-        "desc": "Manufacturer-compatible software updates improve reliability, compatibility, functionality and system response."
+        "title": "",
+        "desc": ""
       }
     },
     "Doposazenie": {
-      "title": "BMW retrofitting and upgrades",
+      "title": "BMW retrofits, installation and coding",
+      "intro": "Does your BMW have parking sensors but no reversing camera? Are you thinking about upgrading the sound system? Before ordering parts, we check the car’s factory specification. That tells us what we can reuse and what needs adding or replacing.",
       "block1": {
-        "title": "More comfort and modern features",
-        "desc": "We install and code cameras, sensors, lighting, multimedia, CarPlay and other equipment for factory-like operation."
+        "title": "Cameras, lighting and infotainment",
+        "desc": "We fit reversing cameras, 360° camera systems, parking sensors, cruise control, LED lighting and premium audio systems. We can also check whether Apple CarPlay can be activated on your existing head unit."
       },
       "block2": {
-        "title": "Popular BMW retrofit options",
-        "desc": "We install and code cameras, sensors, lighting, multimedia, CarPlay and other equipment for factory-like operation."
+        "title": "",
+        "desc": "Once the hardware is in place, we program and code the modules that work with it. Discuss your BMW retrofit with our workshop in Kraków or with BLS Select in Wolica near Warsaw. Tell us the model, year and feature you’d like to add."
       },
       "block3": {
-        "title": "Professional installation and coding",
-        "desc": "We install and code cameras, sensors, lighting, multimedia, CarPlay and other equipment for factory-like operation."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Factory-like integration",
-        "desc": "We install and code cameras, sensors, lighting, multimedia, CarPlay and other equipment for factory-like operation."
+        "title": "",
+        "desc": ""
       }
     },
     "Powypadkowe": {
-      "title": "BMW post-accident repair",
+      "title": "BMW accident repairs for mechanical and electronic systems",
+      "intro": "Even a minor collision can leave mechanical or electrical damage behind a small mark on the bodywork. In Kraków and in Wolica near Warsaw, we inspect accident-damaged BMWs, assess the damage and carry out mechanical and electronic repairs.",
       "block1": {
-        "title": "Comprehensive accident-repair service",
-        "desc": "We identify visible and hidden collision damage and restore affected mechanical, electronic and safety systems."
+        "title": "What the work covers",
+        "desc": "We inspect the components that may have taken the impact. After repairs, we check that they work properly and explain what still needs attention. If the bodywork needs straightening or painting, you’ll need a body shop for that part of the repair."
       },
       "block2": {
-        "title": "Accurate damage assessment",
-        "desc": "We identify visible and hidden collision damage and restore affected mechanical, electronic and safety systems."
+        "title": "Paperwork for your insurer",
+        "desc": "We help assess the repairs and prepare the paperwork for your insurance claim. When you first contact us, describe the collision and let us know whether the insurer has already inspected the car."
       },
       "block3": {
-        "title": "Mechanical and electronic repairs",
-        "desc": "We identify visible and hidden collision damage and restore affected mechanical, electronic and safety systems."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "A safe return to the road",
-        "desc": "We identify visible and hidden collision damage and restore affected mechanical, electronic and safety systems."
+        "title": "",
+        "desc": ""
       }
     },
     "Alarmy": {
-      "title": "BMW alarm and anti-theft systems",
+      "title": "BMW theft protection with the SOWA ATS02 alarm and SSI01 immobiliser",
+      "intro": "At BLS in Kraków and in Wolica near Warsaw, we install and configure SOWA security systems for BMWs. The right setup depends on whether you want event alerts, protection for the diagnostic port or an extra authorisation step before the engine starts.",
       "block1": {
-        "title": "Professional vehicle security",
-        "desc": "We integrate modern alarms and immobilisers with BMW electronics without cutting original wiring."
+        "title": "SOWA ATS02 alarm",
+        "desc": "The ATS02 communicates with the car’s factory electronics over the CAN bus, including the CAS or BDC module. It protects the OBD port and logs attempts to read or clear fault codes. It keeps an alarm history and supports GSM/SMS notifications. An optional GPS/GPRS module lets you check the car’s location in an app. During setup, we can also check registered keys, add a new one or block a stolen key."
       },
       "block2": {
-        "title": "Sowa ATS 02 alarm system",
-        "desc": "We integrate modern alarms and immobilisers with BMW electronics without cutting original wiring."
+        "title": "SOWA SSI01 immobiliser",
+        "desc": "The SSI01 requires a personal PIN before the engine can start. We integrate it with the car’s electronics without cutting the factory wiring loom. Give us your BMW’s model and year so we can check the appropriate setup."
       },
       "block3": {
-        "title": "Sowa SSI 01 immobiliser",
-        "desc": "We integrate modern alarms and immobilisers with BMW electronics without cutting original wiring."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Careful, non-invasive installation",
-        "desc": "We integrate modern alarms and immobilisers with BMW electronics without cutting original wiring."
+        "title": "",
+        "desc": ""
       }
     },
     "Wulkanizacja": {
-      "title": "BMW tyre replacement and storage",
+      "title": "BMW tyre fitting and wheel balancing",
+      "intro": "Book a seasonal tyre change in Kraków or in Wolica near Warsaw. When switching between summer and winter tyres, we inspect the tyres and rims, then balance the wheels after fitting. If the steering wheel has been vibrating at a particular speed, mention it before we start.",
       "block1": {
-        "title": "Complete BMW tyre service",
-        "desc": "We fit and balance road or track tyres, inspect wheels and offer storage in suitable conditions."
+        "title": "Choosing tyres for road or track",
+        "desc": "We help you choose a new set to suit your car and your day-to-day driving. For track use, we can advise on slicks or semi-slicks based on the conditions you expect."
       },
       "block2": {
-        "title": "Seasonal tyre replacement",
-        "desc": "We fit and balance road or track tyres, inspect wheels and offer storage in suitable conditions."
+        "title": "Seasonal tyre storage",
+        "desc": "You can leave the set we remove with us until next season. We store tyres in a cool, dry place. When you book, let us know whether you’re bringing your own set and whether you’d like storage."
       },
       "block3": {
-        "title": "Secure tyre storage",
-        "desc": "We fit and balance road or track tyres, inspect wheels and offer storage in suitable conditions."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Professional fitting and convenience",
-        "desc": "We fit and balance road or track tyres, inspect wheels and offer storage in suitable conditions."
+        "title": "",
+        "desc": ""
       }
     },
     "CzyszczenieDolotu": {
       "title": "BMW intake cleaning with walnut blasting",
+      "intro": "Carbon deposits can narrow the intake ports on BMW N47, B47, N57 and B57 diesel engines. Direct-injection petrol engines can develop similar deposits. At BLS in Kraków and in Wolica near Warsaw, we clean intake manifolds and cylinder head intake ports.",
       "block1": {
-        "title": "A method that is safe for the engine",
-        "desc": "Walnut-shell cleaning safely removes intake deposits to restore airflow, response and efficiency."
+        "title": "How walnut blasting works",
+        "desc": "We use equipment that directs crushed walnut shell granules into the intake ports to remove carbon build-up and restore airflow. While we have access, we inspect the surrounding components, especially if deposits have returned soon after a previous clean."
       },
       "block2": {
-        "title": "Professional manifold and intake-port cleaning",
-        "desc": "Walnut-shell cleaning safely removes intake deposits to restore airflow, response and efficiency."
+        "title": "When to check the intake manifold",
+        "desc": "Around 80,000–100,000 km is a useful point to discuss an intake inspection. If the EGR system is faulty, deposits can build up much sooner. We decide whether cleaning is needed after inspecting the intake on your engine."
       },
       "block3": {
-        "title": "Restored airflow and performance",
-        "desc": "Walnut-shell cleaning safely removes intake deposits to restore airflow, response and efficiency."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "Additional component inspection",
-        "desc": "Walnut-shell cleaning safely removes intake deposits to restore airflow, response and efficiency."
+        "title": "",
+        "desc": ""
       }
     },
     "Rozrząd": {
-      "title": "BMW timing system replacement",
+      "title": "BMW timing chain inspection and replacement",
+      "intro": "A metallic noise on start-up, difficulty starting or a loss of power is worth investigating. These symptoms can have several causes. When you book, tell us the engine code, mileage and whether the timing chain has been replaced before.",
       "block1": {
-        "title": "When to inspect the timing system",
-        "desc": "We inspect and replace timing components according to mileage, engine condition and manufacturer guidance."
+        "title": "Which engines do we work on?",
+        "desc": "We inspect timing chain systems on BMW diesels including the N47, N57, B47 and B57, and petrol engines including the N20, N55, B48 and B58. What we check and whether the chain needs replacing depend on the engine design, service history and condition of the components."
       },
       "block2": {
-        "title": "Why regular checks matter",
-        "desc": "We inspect and replace timing components according to mileage, engine condition and manufacturer guidance."
+        "title": "When to book a timing chain check",
+        "desc": "If your BMW has covered more than 100,000 km and its timing chain history is unknown, it’s worth discussing an inspection. Even at 150,000 km, the decision to replace it depends on the condition of your engine. Report an unusual noise whatever the mileage. Book a timing chain inspection in Kraków or in Wolica near Warsaw."
       },
       "block3": {
-        "title": "BMW petrol and diesel engine coverage",
-        "desc": "We inspect and replace timing components according to mileage, engine condition and manufacturer guidance."
+        "title": "",
+        "desc": ""
       },
       "block4": {
-        "title": "When replacement is required",
-        "desc": "We inspect and replace timing components according to mileage, engine condition and manufacturer guidance."
+        "title": "",
+        "desc": ""
       }
     },
     "tor": {
-      "title": "Track car preparation and setup",
+      "title": "BMW track day and race preparation",
+      "intro": "A car that does a few track sessions a season calls for a different setup from a dedicated race car. Tell us where you drive, which tyres you run and what you want to improve. Discuss your build with BLS Service in Kraków or BLS Select in Wolica near Warsaw.",
       "block1": {
-        "title": "Preparing a car for racing",
-        "desc": "We prepare engines, suspension, brakes, tyres, aerodynamics and safety equipment for reliable track use."
+        "title": "Brakes, suspension and tyres",
+        "desc": "We select sports brake discs and pads, dampers and springs. We set the ride height and help you choose slicks or semi-slicks for the track conditions."
       },
       "block2": {
-        "title": "Engine, suspension, brake and tyre upgrades",
-        "desc": "We prepare engines, suspension, brakes, tyres, aerodynamics and safety equipment for reliable track use."
+        "title": "Engine, aerodynamics and weight",
+        "desc": "Depending on the build, we can remap the engine, modify the intake and exhaust, and fit a turbocharger or supercharger. For more extensive builds, we select spoilers, diffusers and lightweight carbon fibre components. We consider these alongside the suspension setup and how the car will be used."
       },
       "block3": {
-        "title": "Aerodynamic modifications",
-        "desc": "We prepare engines, suspension, brakes, tyres, aerodynamics and safety equipment for reliable track use."
+        "title": "Safety equipment",
+        "desc": "For a race build, we discuss fitting a roll bar or roll cage, a racing seat, a six-point harness and a fire suppression system. If you plan to compete in a particular series, tell us which one when we first discuss the car."
       },
       "block4": {
-        "title": "Essential track safety equipment",
-        "desc": "We prepare engines, suspension, brakes, tyres, aerodynamics and safety equipment for reliable track use."
+        "title": "",
+        "desc": ""
       }
     }
   }

@@ -57,13 +57,13 @@ const ServiceSection = () => {
               />
             </div>
             <div className={styles.text}>
-              <h3>{t("suspension.title")}</h3>
+              {t("suspension.title") && <h3>{t("suspension.title")}</h3>}
               <p>{t("suspension.desc")}</p>
             </div>
           </div>
     
           {/* 4 */}
-          <div className={styles.block4}>
+          <div className={styles.block4} hidden={!t("service.desc")}>
             <div className={styles.imageWrapper}>
               <Image
                 src="/images/uslugi/elektryczne/sq/4.jpg"
