@@ -9,7 +9,7 @@ import {
 
 const GTM_IDS: Record<BranchKey, string> = {
   krakow: "GTM-MTN9TZKH",
-  warsaw: "GTM-59Z66MJ3",
+  warsaw: "GTM-TP7H3KMC",
 };
 
 declare global {
