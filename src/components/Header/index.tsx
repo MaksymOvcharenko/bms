@@ -14,11 +14,14 @@ import { RiMenuLine } from 'react-icons/ri';
 import MobileMenu from '../MobMenu/MobMenu';
 import SocialLinks from '../SocialLinks/SocialLinks';
 import { trackPhoneClick } from '@/lib/gtmEvents';
-import { contact } from '@/config/contact';
+import { branches } from '@/config/contact';
 import BranchSwitcher from '../BranchSwitcher/BranchSwitcher';
+import { useSelectedBranch } from '@/hooks/useSelectedBranch';
 export default function Header() {
   const t = useTranslations('Navigation');
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const selectedBranch = useSelectedBranch();
+  const activeContact = branches[selectedBranch];
 
   const toggleMenu = () => setIsMenuOpen(prev => !prev);
   useEffect(() => {
@@ -56,7 +59,7 @@ export default function Header() {
           </div>
         </nav>
         <div className={styles.socLink}><SocialLinks />
-           <a href={contact.phoneHref} className={styles.socLinkTel} onClick={() => trackPhoneClick(contact.phoneGtm, "header")}>{contact.phoneDisplay}</a></div>
+           <a href={activeContact.phoneHref} className={styles.socLinkTel} onClick={() => trackPhoneClick(activeContact.phoneGtm, "header")}>{activeContact.phoneDisplay}</a></div>
         <button
           className={styles.burger}
           onClick={toggleMenu}
