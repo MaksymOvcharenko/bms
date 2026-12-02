@@ -48,7 +48,7 @@ export default async function BlogPostPage({
   const { items: allPosts } = await client.getEntries({
     content_type: "blsBlog",
     locale: contentfulLocaleMap[locale],
-    order: "-fields.publishedDate" as any, // каст до any, інакше TS буде скаржитися
+    order: "-sys.createdAt" as any,
   });
 
   const currentIndex = allPosts.findIndex(
@@ -56,7 +56,7 @@ export default async function BlogPostPage({
   );
 
   const currentPost = allPosts[currentIndex];
-  const prevPost = allPosts[currentIndex + 1]; // бо в Contentful order: -date (тобто найновіший перший)
+  const prevPost = allPosts[currentIndex + 1]; // Старіша стаття в порядку «найновіші спочатку».
   const nextPost = allPosts[currentIndex - 1];
 
   if (!currentPost) notFound();

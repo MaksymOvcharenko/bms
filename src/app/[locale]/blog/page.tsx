@@ -71,7 +71,7 @@ export default async function BlogPage({
   const { items, total } = await client.getEntries({
     content_type: "blsBlog",
     locale: contentfulLocaleMap[locale],
-    order: "-fields.publishedDate" as any,
+    order: "-sys.createdAt" as any,
     skip,
     limit: POSTS_PER_PAGE,
   });
