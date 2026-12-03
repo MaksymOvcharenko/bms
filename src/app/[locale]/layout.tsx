@@ -16,6 +16,7 @@ import { isLocale, Locale, locales, localizePath } from "@/config/i18n";
 import type { Metadata } from "next";
 import BranchWelcome from "@/components/BranchWelcome/BranchWelcome";
 import BranchGtm from "@/components/BranchGtm/BranchGtm";
+import BranchTitle from "@/components/BranchTitle/BranchTitle";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -84,6 +85,7 @@ export default async function RootLayout({
       <body className={inter.className}>
         <NextIntlClientProvider locale={locale} messages={messages}>
           <BranchGtm />
+          <BranchTitle />
           <BranchWelcome />
                  <Suspense fallback={null}>
           <GtmPageView />
