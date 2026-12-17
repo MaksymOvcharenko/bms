@@ -7,8 +7,15 @@ import type { BranchKey } from '@/config/contact';
 export const BRANCH_STORAGE_KEY = 'bls-selected-branch-v3';
 export const BRANCH_CHANGED_EVENT = 'bls-branch-changed';
 
+export function branchFromPathname(pathname: string): BranchKey | null {
+  return /\/w\/?$/.test(pathname) ? 'warsaw' : null;
+}
+
 function readSelectedBranch(): BranchKey {
   if (typeof window === 'undefined') return 'krakow';
+
+  const branchFromUrl = branchFromPathname(window.location.pathname);
+  if (branchFromUrl) return branchFromUrl;
 
   return window.localStorage.getItem(BRANCH_STORAGE_KEY) === 'warsaw'
     ? 'warsaw'
@@ -49,6 +56,7 @@ export function useSelectedBranch() {
 
   useEffect(() => {
     const savedBranch = readSelectedBranch();
+    window.localStorage.setItem(BRANCH_STORAGE_KEY, savedBranch);
     setBranch(savedBranch);
     syncBranchUrl(savedBranch);
 

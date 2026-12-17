@@ -5,11 +5,12 @@ import type { BranchKey } from "@/config/contact";
 import {
   BRANCH_CHANGED_EVENT,
   BRANCH_STORAGE_KEY,
+  branchFromPathname,
 } from "@/hooks/useSelectedBranch";
 
 const GTM_IDS: Record<BranchKey, string> = {
   krakow: "GTM-MTN9TZKH",
-  warsaw: "GTM-TP7H3KMC",
+  warsaw: "GTM-NPDMMV9Q",
 };
 
 declare global {
@@ -19,6 +20,9 @@ declare global {
 }
 
 function readStoredBranch(): BranchKey | null {
+  const branchFromUrl = branchFromPathname(window.location.pathname);
+  if (branchFromUrl) return branchFromUrl;
+
   const branch = window.localStorage.getItem(BRANCH_STORAGE_KEY);
   return branch === "krakow" || branch === "warsaw" ? branch : null;
 }

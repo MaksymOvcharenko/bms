@@ -17,6 +17,8 @@ import type { Metadata } from "next";
 import BranchWelcome from "@/components/BranchWelcome/BranchWelcome";
 import BranchGtm from "@/components/BranchGtm/BranchGtm";
 import BranchTitle from "@/components/BranchTitle/BranchTitle";
+import ConsentBanner from "@/components/ConsentBanner/ConsentBanner";
+import { CONSENT_STORAGE_KEY } from "@/lib/consent";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -77,6 +79,27 @@ export default async function RootLayout({
   return (
     <html lang={locale}>
       <head>
+        <script
+          id="google-consent-default"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              var savedConsent = null;
+              try {
+                savedConsent = localStorage.getItem('${CONSENT_STORAGE_KEY}');
+              } catch (error) {}
+              var consentState = savedConsent === 'granted' ? 'granted' : 'denied';
+              gtag('consent', 'default', {
+                ad_storage: consentState,
+                analytics_storage: consentState,
+                ad_user_data: consentState,
+                ad_personalization: consentState,
+                wait_for_update: 500
+              });
+            `,
+          }}
+        />
          <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -87,6 +110,7 @@ export default async function RootLayout({
           <BranchGtm />
           <BranchTitle />
           <BranchWelcome />
+          <ConsentBanner />
                  <Suspense fallback={null}>
           <GtmPageView />
         </Suspense>

@@ -19,6 +19,14 @@
   "Footer": {
     "copyright": "© 2026 BLS SERVICE"
   },
+  "ConsentBanner": {
+    "title": "Your privacy and cookies",
+    "description": "We use cookies and Google services for analytics, advertising measurement and ad personalisation. You can accept or reject these purposes and change your choice later.",
+    "privacy_link": "Google Privacy Policy",
+    "accept": "Accept",
+    "reject": "Reject",
+    "settings": "Cookie settings"
+  },
   "Contact": {
     "title": "How to find us",
     "we_wait": "We look forward to seeing you!",

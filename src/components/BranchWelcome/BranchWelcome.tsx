@@ -4,7 +4,11 @@ import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { MapPin } from 'lucide-react';
 import type { BranchKey } from '@/config/contact';
-import { BRANCH_STORAGE_KEY, saveSelectedBranch } from '@/hooks/useSelectedBranch';
+import {
+  BRANCH_STORAGE_KEY,
+  branchFromPathname,
+  saveSelectedBranch,
+} from '@/hooks/useSelectedBranch';
 import styles from './BranchWelcome.module.css';
 
 export default function BranchWelcome() {
@@ -12,6 +16,12 @@ export default function BranchWelcome() {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
+    if (branchFromPathname(window.location.pathname) === 'warsaw') {
+      window.localStorage.setItem(BRANCH_STORAGE_KEY, 'warsaw');
+      setIsOpen(false);
+      return;
+    }
+
     setIsOpen(window.localStorage.getItem(BRANCH_STORAGE_KEY) === null);
   }, []);
 
