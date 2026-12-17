@@ -31,8 +31,8 @@ export const branches = {
     telegram: "https://t.me/+48575772223",
     whatsapp: "https://wa.me/48575772223",
     address: "Sękocińska 38/B, 05-830 Wolica",
-    maps: "https://maps.google.com/maps/place//data=!4m2!3m1!1s0x4719359f5ff85f13:0x85bdbd52fdeaadce?entry=s&sa=X&ved=2ahUKEwj9-szI4IqYAxXVLhAIHYXMHUMQ4kB6BAgbEAA&hl=pl",
-    mapEmbed: "https://www.google.com/maps?q=S%C4%99koci%C5%84ska%2038%2FB%2C%2005-830%20Wolica&output=embed",
+    maps: "https://maps.app.goo.gl/usuwm1a8UXu3qZYh7",
+    mapEmbed: "https://www.google.com/maps?q=Auto%20Serwis%20BLS%20Select%20Warszawa%2C%20S%C4%99koci%C5%84ska%2038%2FB%2C%2005-830%20Wolica&output=embed",
     socials: {
       instagram: "https://www.instagram.com/bls_select_warszawa",
       facebook: "https://www.facebook.com/profile.php?id=61596577741915",
